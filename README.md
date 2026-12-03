@@ -2,9 +2,7 @@
 
 Aplicación web desarrollada con **Django** y **Django REST Framework** para administrar cursos y eventos académicos, instructores, alumnos, inscripciones y evidencias de participación. Incluye una interfaz web propia (plantillas HTML con Bootstrap) y una API REST.
 
-> **Proyecto final de la materia de Frameworks.**
-> Equipo: `[NOMBRE DEL EQUIPO]` · Integrantes: `[INTEGRANTE 1]`, `[INTEGRANTE 2]`, `[INTEGRANTE 3]`
-> Institución: `[INSTITUCIÓN]` · Fecha: `[FECHA DE ENTREGA]`
+
 
 ---
 
