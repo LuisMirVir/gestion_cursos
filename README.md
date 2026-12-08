@@ -2,7 +2,9 @@
 
 Aplicación web desarrollada con **Django** y **Django REST Framework** para administrar cursos y eventos académicos, instructores, alumnos, inscripciones y evidencias de participación. Incluye una interfaz web propia (plantillas HTML con Bootstrap) y una API REST.
 
-
+> **Proyecto final de la materia de Frameworks.**
+> Integrantes: `[Cristian Adrian Esparza]`, `[Diego Ricardo Esparza]`, `[Gerardo Carrillo]`, `[Luis Miranda]`
+> Institución: `[UAZ]` · Fecha: `[07/12/2026]`
 
 ---
 
@@ -147,18 +149,19 @@ Un **administrador** es cualquier usuario con `is_staff` o `is_superuser`. Un **
 
 | Acción | Visitante | Alumno | Instructor | Administrador |
 |---|---|---|---|---|
-| Ver el catálogo y el detalle de cursos | ✅ | ✅ | ✅ | ✅ |
-| Registrarse e iniciar sesión | ✅ | | | |
-| Inscribirse y cancelar su inscripción | | ✅ | | |
-| Subir, reemplazar y eliminar su evidencia | | ✅ | | |
-| Ver sus inscripciones (**Mis cursos**) | | ✅ | | |
-| Ver los cursos que imparte (**Mis cursos**) | | | ✅ | |
-| Ver los inscritos de un curso | | | Solo **sus** cursos | ✅ Todos |
-| Ver una evidencia | | Solo la suya | De **sus** cursos | ✅ Todas |
-| Editar su perfil (nombre y teléfono) y cambiar su contraseña | | ✅ | ✅ | Solo la contraseña |
-| Crear, editar y eliminar cursos | | | | ✅ |
-| Gestionar instructores y alumnos | | | | ✅ |
-| Crear, cancelar, reactivar y eliminar inscripciones de cualquier alumno | | | | ✅ |
+| Ver el catálogo y el detalle de cursos | x | x | x | x |
+| Registrarse e iniciar sesión | x | | | |
+| Inscribirse y cancelar su inscripción | | x | | |
+| Subir, reemplazar y eliminar su evidencia | | x | | |
+| Ver sus inscripciones (**Mis cursos**) | | x | | |
+| Ver los cursos que imparte (**Mis cursos**) | | | x | |
+| Ver los inscritos de un curso | | | Solo **sus** cursos | Todos |
+| Ver una evidencia | | Solo la suya | De **sus** cursos | Todas |
+| Editar su perfil (nombre y teléfono) y cambiar su contraseña | | x | x | Solo la contraseña |
+| Crear, editar y eliminar cursos | | | | x |
+| Gestionar instructores y alumnos | | | | x |
+| Crear, cancelar, reactivar y eliminar inscripciones de cualquier alumno | | | | x |
+
 
 **Notas:**
 - El **correo** y la **matrícula** solo los modifica un administrador.
